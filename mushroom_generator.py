@@ -66,8 +66,8 @@ class MushroomGeneratorProperties(PropertyGroup):
     max_distance: FloatProperty(name="Max Distance", default=250.0, min=10, max=1000.0) # type: ignore
     head_scale_min: FloatProperty(name="Head Scale Min", default=1, min=0.5, max=10.0) # type: ignore
     head_scale_max: FloatProperty(name="Head Scale Max", default=1.5, min=0.5, max=10.0) # type: ignore
-    leg_height_min: FloatProperty(name="Leg Height Min", default=5, min=1, max=10) # type: ignore
-    leg_height_max: FloatProperty(name="Leg Height Max", default=15, min=1, max=10) # type: ignore
+    leg_height_min: FloatProperty(name="Leg Height Min", default=1, min=1, max=10) # type: ignore
+    leg_height_max: FloatProperty(name="Leg Height Max", default=5, min=1, max=10) # type: ignore
     leg_width_min: FloatProperty(name="Leg Width Min", default=2, min=1, max=10) # type: ignore
     leg_width_max: FloatProperty(name="Leg Width Max", default=5, min=1, max=10) # type: ignore
     enable_rings: BoolProperty(name="Enable Rings", default=True) # type: ignore
